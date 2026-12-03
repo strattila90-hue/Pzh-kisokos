@@ -1,7 +1,7 @@
-/* PzH Milliomos service worker – v1.47.1
+/* PzH Milliomos service worker – v1.47.2
    Offline működés: a játék fájljai gyorsítótárba kerülnek.
    Az oldal (index.html) hálózat-első: ha van net, mindig a legfrissebb jön, ha nincs, a tárolt. */
-const VERSION = "1.47.1";
+const VERSION = "1.47.2";
 const CACHE = "pzh-milliomos-" + VERSION;
 /* a stílus, a kérdésbank és a program külön fájl; a ?v= miatt minden verzió a saját példányát kapja */
 const ASSETS = ["app.css", "data.js", "app.js"].map(f => f + "?v=" + VERSION);
