@@ -1,5 +1,5 @@
 {
- "version": "1.47.1",
+ "version": "1.47.2",
  "date": "2026-12-03",
- "notes": "Akadálymentesség: a zárt ranglista-fiók nem kap fókuszt, a ranglista-táblázat billentyűzettel görgethető"
+ "notes": "Hibatűrés: sérült mentett eredmény mellett is elindul a kvíz"
 }
