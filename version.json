@@ -1,5 +1,5 @@
 {
- "version": "1.47.0",
- "date": "2026-11-16",
- "notes": "Téma-választó, okosabb vissza gomb, témakör-bontás a kvíz végén, gyorsabb indulás"
+ "version": "1.47.1",
+ "date": "2026-12-03",
+ "notes": "Akadálymentesség: a zárt ranglista-fiók nem kap fókuszt, a ranglista-táblázat billentyűzettel görgethető"
 }
